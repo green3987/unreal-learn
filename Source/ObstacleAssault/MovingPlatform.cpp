@@ -1,4 +1,4 @@
-// Fill out your copyright notice in the Description page of Project Settings.
+ï»¿// Fill out your copyright notice in the Description page of Project Settings.
 
 
 #include "MovingPlatform.h"
@@ -21,7 +21,7 @@ void AMovingPlatform::BeginPlay()
 }
 
 // Called every frame
-void AMovingPlatform::Tick(float DeltaTime)//Ã¿Ö¡¶¼»áµ÷ÓÃ
+void AMovingPlatform::Tick(float DeltaTime)//æ¯å¸§éƒ½ä¼šè°ƒç”¨
 {
 	Super::Tick(DeltaTime);
 

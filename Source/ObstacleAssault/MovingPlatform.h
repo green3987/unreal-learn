@@ -1,4 +1,4 @@
-// Fill out your copyright notice in the Description page of Project Settings.
+ï»¿// Fill out your copyright notice in the Description page of Project Settings.
 
 #pragma once
 
@@ -23,7 +23,7 @@ public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
-	UPROPERTY(EditAnywhere)//¿É±à¼­×´Ì¬
+	UPROPERTY(EditAnywhere)//å¯ç¼–è¾‘çŠ¶æ€
 	FVector PlatformVelocity = FVector(0.0f, 0.0f, 0.0f);
 
 	void RotatePlatform(float DetalTime);
@@ -40,6 +40,6 @@ public:
 	UPROPERTY(EditAnywhere)
 	FRotator RotationVelocity;
 
-	// FVector StartLocation = FVector();//³õÊ¼»¯ ÓĞÖµ
-	FVector StartLocation; //´´¼û±äÁ¿ Ã»¸³Öµ
+	// FVector StartLocation = FVector();//åˆå§‹åŒ– æœ‰å€¼
+	FVector StartLocation; //åˆ›è§å˜é‡ æ²¡èµ‹å€¼
 };
